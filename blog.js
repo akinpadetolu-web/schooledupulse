@@ -22,17 +22,18 @@ filterBar.addEventListener('click', function (e) {
   if (grid.getBoundingClientRect().top < 0) grid.scrollIntoView();
 });
 
-// ---- Newsletter: opens the visitor's email app with the request filled in ----
-document.getElementById('newsletterForm').addEventListener('submit', function (e) {
+// ---- Newsletter ----
+var newsletter = document.getElementById('newsletterForm');
+newsletter.addEventListener('submit', function (e) {
   e.preventDefault();
-  var email = this.elements.email.value;
-  window.location.href = 'mailto:' + CONTACT_EMAIL +
-    '?subject=' + encodeURIComponent('Newsletter signup') +
-    '&body=' + encodeURIComponent('Please add me to the newsletter: ' + email);
-  var status = document.getElementById('newsletterStatus');
-  status.textContent = 'Press send in your email app to finish signing up. If it didn\'t open, write to us at ';
-  var link = document.createElement('a');
-  link.href = 'mailto:' + CONTACT_EMAIL;
-  link.textContent = CONTACT_EMAIL;
-  status.appendChild(link);
+  sendForm(newsletter, 'Newsletter signup', function (result) {
+    if (result === 'sent') {
+      newsletter.reset();
+      setStatus('Thank you. We have your signup.');
+    } else if (result === 'email') {
+      setStatus('Press send in your email app to finish signing up. If it didn\'t open, write to us at', 'mailto:' + CONTACT_EMAIL, CONTACT_EMAIL);
+    } else {
+      setStatus('Your signup didn\'t go through. Please try again, or write to us at', 'mailto:' + CONTACT_EMAIL, CONTACT_EMAIL);
+    }
+  });
 });

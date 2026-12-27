@@ -47,7 +47,7 @@
 
       <div class="nav-actions">
         <a href="#login" data-link="login" class="nav-login">Login</a>
-        <a href="#demo" class="btn btn-primary btn-sm">Book a Free Demo</a>
+        <a href="demo.html" class="btn btn-primary btn-sm">Book a Free Demo</a>
         <button class="nav-burger" id="burger" type="button" aria-controls="mobileMenu" aria-label="Toggle navigation menu" aria-expanded="false">
           <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" id="burger-icon">
             <line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/>
@@ -64,7 +64,7 @@
     <a href="#pricing">Pricing</a>
     <a href="#about">About</a>
     <a href="blog.html">Blog</a>
-    <a href="#demo">Book a Free Demo</a>
+    <a href="demo.html">Book a Free Demo</a>
     <a href="#login" data-link="login" class="accent">Login to School Educational Pulse &rarr;</a>
   </div>
 
@@ -92,7 +92,7 @@
           </p>
 
           <div class="hero-actions">
-            <a href="#demo" class="btn btn-primary">
+            <a href="demo.html" class="btn btn-primary">
               Book a Free Demo
               <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </a>
@@ -378,11 +378,11 @@
             </ul>
 
             <div class="pricing-actions">
-              <a href="#demo" class="btn btn-primary">
+              <a href="demo.html" class="btn btn-primary">
                 Book a Demo
                 <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
               </a>
-              <a href="#demo" class="btn btn-outline" data-interest="Pilot program">Start Pilot Program</a>
+              <a href="demo.html?interest=pilot" class="btn btn-outline">Start Pilot Program</a>
             </div>
           </div>
         </div>
@@ -476,33 +476,16 @@
         <div class="glass-card final-card">
           <h2>Catch the warning <span class="gradient-text">before it's too late</span>.</h2>
           <p>See the SchoolEduPulse live dashboard and early warning detection system in action. Request a demo and find out which students need help &mdash; before any of them fail.</p>
-          <form class="demo-form" id="demoForm">
-            <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required /></div>
-            <div class="field"><label for="f-school">School name</label><input id="f-school" name="school" autocomplete="organization" required /></div>
-            <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required /></div>
-            <div class="field"><label for="f-phone">Phone <span>(optional)</span></label><input id="f-phone" name="phone" type="tel" autocomplete="tel" /></div>
-            <div class="field"><label for="f-students">Number of students</label>
-              <select id="f-students" name="students" required>
-                <option value="">Select a range</option>
-                <option>Under 200</option><option>200 to 500</option><option>501 to 1,000</option><option>Over 1,000</option>
-              </select>
-            </div>
-            <div class="field"><label for="f-interest">I'm interested in</label>
-              <select id="f-interest" name="interest"><option>Free demo</option><option>Pilot program</option></select>
-            </div>
-            <div class="field field-wide"><label for="f-message">Anything we should know? <span>(optional)</span></label><textarea id="f-message" name="message" rows="3"></textarea></div>
-            <div class="final-actions">
-              <button type="submit" class="btn btn-primary">
-                Book a Free Demo
-                <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-              </button>
-              <a href="#login" data-link="login" class="btn btn-outline">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" x2="3" y1="12" y2="12"/></svg>
-                Login to SchoolEduPulse
-              </a>
-            </div>
-            <p class="form-status" id="formStatus" role="status"></p>
-          </form>
+          <div class="final-actions">
+            <a href="demo.html" class="btn btn-primary">
+              Book a Free Demo
+              <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#login" data-link="login" class="btn btn-outline">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" x2="3" y1="12" y2="12"/></svg>
+              Login to SchoolEduPulse
+            </a>
+          </div>
         </div>
       </div>
     </section>

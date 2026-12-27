@@ -23,8 +23,16 @@ var LINKS = {
 var CONTACT_EMAIL = 'support@schooledupulse.com';
 
 // Address of a form service or your own backend that accepts a JSON POST.
-// While empty, the demo form opens the visitor's email app with the request filled in.
-var FORM_ENDPOINT = '';
+// Receives the demo, onboarding and newsletter forms (Formspree).
+// While empty, the forms open the visitor's email app with the details filled in.
+var FORM_ENDPOINT = 'https://formspree.io/f/xeakvvpj';
+
+// The recorded demo: a YouTube or Vimeo link, or a video file such as 'videos/demo.mp4'.
+var DEMO_VIDEO = 'https://youtu.be/GyZ3-zktZVw';
+
+// Optional: a calendar booking link (Calendly, Google Calendar and so on).
+// While empty, visitors ask for a day and time with the form on onboarding.html.
+var BOOKING_URL = '';
 
 // ---- Navbar: solid background after scrolling ----
 var nav = document.getElementById('nav');
