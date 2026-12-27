@@ -3,14 +3,11 @@
 // ============================================================
 // Used by every page. Paste the full address between the quotes.
 // While one is empty, clicking that link shows a short notice instead.
-// schooledupulse.com was not loading on 26 Dec 2026 (Cloudflare error 1000).
-// Once it works again, fill in:
-//   login:   'https://login.schooledupulse.com'
-//   terms:   'https://schooledupulse.com/terms-of-service'
+// When the login site is ready, set login to 'https://login.schooledupulse.com'.
 var LINKS = {
   login: '',
   privacy: 'privacy.html',
-  terms: '',
+  terms: 'terms.html',
   linkedin: 'https://www.linkedin.com/company/school-educational-pulse/',
   x: 'https://x.com/Schooledupulse',
   instagram: 'https://www.instagram.com/schooledupulse/',
