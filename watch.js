@@ -28,5 +28,3 @@ function showVideo(url) {
   frame.appendChild(el);
 }
 showVideo(DEMO_VIDEO);
-
-if (BOOKING_URL) document.getElementById('bookLink').href = BOOKING_URL;

@@ -1,27 +1,23 @@
-// Step 3: ask for a meeting time.
-if (BOOKING_URL) location.replace(BOOKING_URL);
+// Step 3: the Cal.com calendar. Cal.com then calls api/booked.mjs, which emails the visitor.
+var calendarLink = document.getElementById('calendarLink');
+calendarLink.href = 'https://cal.com/' + CAL_LINK;
+calendarLink.target = '_blank';
+calendarLink.rel = 'noopener';
 
-var form = document.getElementById('onboardingForm');
-var visitor = JSON.parse(sessionStorage.getItem('demoVisitor') || '{}');
-['name', 'school', 'email', 'phone'].forEach(function (k) {
-  if (visitor[k]) form.elements[k].value = visitor[k];
+// Loader from Cal.com's embed code.
+(function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement('script')).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if (typeof namespace === 'string') { cal.ns[namespace] = cal.ns[namespace] || api; p(cal.ns[namespace], ar); p(cal, ['initNamespace', namespace]); } else p(cal, ar); return; } p(cal, ar); }; })(window, 'https://app.cal.com/embed/embed.js', 'init');
+
+Cal('init', 'onboarding', { origin: 'https://app.cal.com' });
+Cal.ns.onboarding('on', {
+  action: 'linkReady',
+  callback: function () {
+    var wait = document.querySelector('#calendar .booking-wait');
+    if (wait) wait.remove();
+  }
 });
-
-var now = new Date();
-form.elements.date.min = [now.getFullYear(), String(now.getMonth() + 1).padStart(2, '0'), String(now.getDate()).padStart(2, '0')].join('-');
-form.elements.timezone.value = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
-
-form.addEventListener('submit', function (e) {
-  e.preventDefault();
-  sendForm(form, 'Onboarding meeting request', function (result, data) {
-    if (result === 'sent') {
-      sendReply('onboarding', data);
-      form.elements.message.value = '';
-      setStatus('Thank you. We have your request and will email you to confirm the meeting.');
-    } else if (result === 'email') {
-      setStatus('Press send in your email app to finish. If it didn\'t open, write to us at', 'mailto:' + CONTACT_EMAIL, CONTACT_EMAIL);
-    } else {
-      setStatus('Your request didn\'t go through. Please try again, or write to us at', 'mailto:' + CONTACT_EMAIL, CONTACT_EMAIL);
-    }
-  });
+Cal.ns.onboarding('inline', {
+  elementOrSelector: '#calendar',
+  calLink: CAL_LINK,
+  config: { layout: 'month_view', theme: 'light', useSlotsViewOnSmallScreen: 'true' }
 });
+Cal.ns.onboarding('ui', { theme: 'light', hideEventTypeDetails: false, layout: 'month_view', cssVarsPerTheme: { light: { 'cal-brand': '#2340c3' } } });

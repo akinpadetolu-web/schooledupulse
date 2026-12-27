@@ -77,26 +77,15 @@
           <li><span>2</span>Watch the demo</li>
           <li aria-current="step"><span>3</span>Book onboarding</li>
         </ol>
-        <div class="glass-card final-card">
+        <div class="flow-head">
           <h1>Book your <span class="gradient-text">onboarding meeting</span>.</h1>
-          <p>Choose the day and time that suit you. We'll reply by email to confirm the meeting.</p>
-          <form class="demo-form" id="onboardingForm">
-            <input class="trap" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" />
-            <div class="field"><label for="o-name">Your name</label><input id="o-name" name="name" autocomplete="name" required /></div>
-            <div class="field"><label for="o-school">School name</label><input id="o-school" name="school" autocomplete="organization" required /></div>
-            <div class="field"><label for="o-email">Email</label><input id="o-email" name="email" type="email" autocomplete="email" required /></div>
-            <div class="field"><label for="o-phone">Phone <span>(optional)</span></label><input id="o-phone" name="phone" type="tel" autocomplete="tel" /></div>
-            <div class="field"><label for="o-date">Preferred day</label><input id="o-date" name="date" type="date" required /></div>
-            <div class="field"><label for="o-time">Preferred time</label><input id="o-time" name="time" type="time" required /></div>
-            <div class="field field-wide"><label for="o-message">What would you like to cover? <span>(optional)</span></label><textarea id="o-message" name="message" rows="3"></textarea></div>
-            <input type="hidden" name="timezone" />
-            <div class="final-actions">
-              <button type="submit" class="btn btn-primary">Request This Time <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
-            </div>
-            <p class="form-note">See how we use your details in our <a href="privacy.html">Privacy Policy</a>.</p>
-            <p class="form-status" id="formStatus" role="status"></p>
-          </form>
+          <p>Pick a time that suits you. We'll email you the Google Meet link straight away.</p>
         </div>
+        <div class="glass-card booking">
+          <div id="calendar"><p class="booking-wait">Loading the calendar&hellip;</p></div>
+          <noscript><p class="booking-wait">The calendar needs JavaScript. Please email support@schooledupulse.com to book.</p></noscript>
+        </div>
+        <p class="booking-help">Asked for the demo already? Use the same email address here. Calendar not showing? <a id="calendarLink" href="onboarding.html">Open it in a new tab</a>. See how we use your details in our <a href="privacy.html">Privacy Policy</a>.</p>
       </div>
     </section>
   </main>
@@ -168,7 +157,6 @@
   <div class="toast" id="toast" role="status"></div>
 
   <script src="site.js"></script>
-  <script src="forms.js"></script>
   <script src="onboarding.js"></script>
 
 </body>

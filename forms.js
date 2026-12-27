@@ -1,4 +1,4 @@
-// Shared by demo.html, onboarding.html and blog.html.
+// Shared by demo.html and blog.html.
 var formStatus = document.getElementById('formStatus');
 var FIELD_NAMES = {
   name: 'Name', school: 'School', email: 'Email', phone: 'Phone', students: 'Students',
