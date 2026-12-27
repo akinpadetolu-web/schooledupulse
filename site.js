@@ -12,11 +12,12 @@ var LINKS = {
   login: '',
   privacy: '',
   terms: '',
-  linkedin: '',
-  x: '',
-  instagram: '',
-  facebook: '',
-  youtube: ''
+  linkedin: 'https://www.linkedin.com/company/school-educational-pulse/',
+  x: 'https://x.com/Schooledupulse',
+  instagram: 'https://www.instagram.com/schooledupulse/',
+  facebook: 'https://www.facebook.com/share/1D4H5UeEz2/',
+  youtube: 'https://youtube.com/@schooledupulse',
+  pinterest: 'https://www.pinterest.com/schooleducationalpulse/'
 };
 
 var CONTACT_EMAIL = 'support@schooledupulse.com';
