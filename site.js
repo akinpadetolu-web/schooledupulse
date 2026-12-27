@@ -6,11 +6,10 @@
 // schooledupulse.com was not loading on 26 Dec 2026 (Cloudflare error 1000).
 // Once it works again, fill in:
 //   login:   'https://login.schooledupulse.com'
-//   privacy: 'https://schooledupulse.com/privacy-policy'
 //   terms:   'https://schooledupulse.com/terms-of-service'
 var LINKS = {
   login: '',
-  privacy: '',
+  privacy: 'privacy.html',
   terms: '',
   linkedin: 'https://www.linkedin.com/company/school-educational-pulse/',
   x: 'https://x.com/Schooledupulse',

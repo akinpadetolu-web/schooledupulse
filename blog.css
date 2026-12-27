@@ -256,3 +256,4 @@ h1,h2,h3,h4{line-height:1.15;letter-spacing:-.02em;font-weight:800}
 @media(prefers-reduced-motion:reduce){.status-dot{animation:none}}
 .card-cover .cover-fallback{height:100%}
 .trap{display:none}
+.newsletter-card .form-note{font-size:.8125rem;margin:1rem 0 0}.form-note a{color:var(--primary);font-weight:600;text-decoration:underline}
