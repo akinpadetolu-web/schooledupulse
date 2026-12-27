@@ -48,3 +48,17 @@ function sendForm(form, type, done) {
     done(result, data);
   });
 }
+
+// Asks api/reply.js to email the visitor. The request is already with us by now,
+// so if this fails the visitor carries on as normal.
+function sendReply(type, data) {
+  fetch('/api/reply', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      type: type, name: data.name, email: data.email,
+      date: data.date, time: data.time, timezone: data.timezone, _gotcha: data._gotcha
+    }),
+    keepalive: true // still sent when the page changes straight after
+  }).catch(function () {});
+}

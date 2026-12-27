@@ -9,7 +9,7 @@ form.addEventListener('submit', function (e) {
     sessionStorage.setItem('demoVisitor', JSON.stringify({
       name: data.name, school: data.school, email: data.email, phone: data.phone
     }));
-    if (result === 'sent') location.href = 'watch.html';
+    if (result === 'sent') { sendReply('demo', data); location.href = 'watch.html'; }
     else if (result === 'email') setStatus('Press send in your email app, then come back here and', 'watch.html', 'watch the demo');
     else setStatus('We couldn\'t save your details. Please try again, or', 'watch.html', 'go straight to the demo');
   });

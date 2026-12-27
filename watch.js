@@ -1,5 +1,6 @@
-// Step 2: the recorded demo. Visitors who skipped the form are sent to it first.
-if (!sessionStorage.getItem('demoVisitor')) location.replace('demo.html');
+// Step 2: the recorded demo. Visitors who skipped the form are sent to it first,
+// unless they came from the link in our reply email.
+if (!sessionStorage.getItem('demoVisitor') && new URLSearchParams(location.search).get('from') !== 'email') location.replace('demo.html');
 
 function showVideo(url) {
   var frame = document.getElementById('videoFrame');

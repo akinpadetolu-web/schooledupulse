@@ -13,8 +13,9 @@ form.elements.timezone.value = Intl.DateTimeFormat().resolvedOptions().timeZone 
 
 form.addEventListener('submit', function (e) {
   e.preventDefault();
-  sendForm(form, 'Onboarding meeting request', function (result) {
+  sendForm(form, 'Onboarding meeting request', function (result, data) {
     if (result === 'sent') {
+      sendReply('onboarding', data);
       form.elements.message.value = '';
       setStatus('Thank you. We have your request and will email you to confirm the meeting.');
     } else if (result === 'email') {
