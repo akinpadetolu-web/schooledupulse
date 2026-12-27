@@ -502,3 +502,34 @@ h1, h2, h3, h4 { line-height: 1.15; letter-spacing: -0.02em; font-weight: 800; }
 .legal li { margin-bottom: 0.5rem; }
 .legal .legal-date { color: var(--muted); font-size: 0.875rem; margin: 0.5rem 0 1.5rem; }
 @media (min-width: 640px) { .legal { padding: 3rem; } }
+
+/* About page */
+.nav-links a.is-active { color: var(--fg); }
+.about { max-width: 48rem; }
+.about-back { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.875rem; color: var(--muted); margin-bottom: 2rem; }
+.about-back:hover { color: var(--primary); }
+.about-back svg { width: 1rem; height: 1rem; }
+.about-card { border-radius: 1.5rem; padding: 2rem 1.5rem; margin-bottom: 2.5rem; }
+.about-card:last-child { margin-bottom: 0; }
+.about-card h1 { font-size: clamp(1.875rem, 4.5vw, 2.25rem); line-height: 1.2; margin-bottom: 1rem; }
+.about-card > p { font-size: 1.0625rem; line-height: 1.85; margin-bottom: 1.5rem; }
+.about-card > p:last-child { margin-bottom: 0; }
+.about-card > .about-lead { font-size: 1.125rem; line-height: 1.7; color: var(--muted); }
+.about-badge { display: inline-block; font-size: 0.75rem; font-weight: 700; padding: 0.25rem 0.75rem; border-radius: 9999px; background: hsl(231 70% 45% / 0.1); color: var(--primary); margin-bottom: 1rem; }
+.about-head { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.5rem; }
+.about-head h2 { font-size: 1.5rem; }
+.about-icon { width: 2.5rem; height: 2.5rem; border-radius: 0.5rem; background: hsl(231 70% 45% / 0.1); color: var(--primary); display: flex; align-items: center; justify-content: center; flex: 0 0 auto; }
+.about-icon svg { width: 1.25rem; height: 1.25rem; }
+.about-features { display: grid; gap: 1.25rem; }
+.about-feature { border-radius: 1rem; padding: 1.25rem; }
+.about-feature h3 { font-size: 1rem; margin: 0.75rem 0 0.375rem; }
+.about-feature p { font-size: 0.875rem; line-height: 1.6; color: var(--muted); }
+.about-cta { text-align: center; }
+.about-card.about-cta > p { display: flex; align-items: center; justify-content: center; gap: 0.75rem; font-size: 1.125rem; font-weight: 600; line-height: 1.4; margin-bottom: 1rem; }
+.about-cta svg { width: 1.25rem; height: 1.25rem; color: var(--primary); flex: 0 0 auto; }
+.about-cta a { font-size: 0.875rem; font-weight: 600; color: var(--primary); }
+.about-cta a:hover { text-decoration: underline; }
+@media (min-width: 640px) {
+  .about-card { padding: 2.5rem; }
+  .about-features { grid-template-columns: repeat(2, 1fr); }
+}
