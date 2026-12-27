@@ -533,3 +533,7 @@ h1, h2, h3, h4 { line-height: 1.15; letter-spacing: -0.02em; font-weight: 800; }
   .about-card { padding: 2.5rem; }
   .about-features { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* Keep button icons full size on narrow screens */
+.btn svg { flex-shrink: 0; }
+@media (max-width: 360px) { .hero-actions .btn { height: auto; min-height: 3rem; padding: 0.5rem 0.75rem; white-space: normal; line-height: 1.3; } }
